@@ -6,6 +6,14 @@
 >
 > ---
 >
+> ## 🌐 My Sites
+>
+> - **[Kentek](https://kentek.vercel.app/)** — kentek.vercel.app
+> - - **[Route Command](https://route-command.com/)** — route-command.com
+>   - - **[Dark Server GIS](https://darkservergis.com/)** — darkservergis.com
+>    
+>     - ---
+>
 > ## 🔧 My Projects
 >
 > - **[exb-publish-agol](https://github.com/teeks822828/exb-publish-agol)** — Claude Code skill: build, publish & debug ArcGIS Experience Builder apps on ArcGIS Online entirely by script
