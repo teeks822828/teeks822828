@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there 👋 I'm teeks822828
 
-<!--
-**teeks822828/teeks822828** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛒 Buy Claude Code Skills
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> **[→ tk-skills.teeks82.chatgpt.site](https://tk-skills.teeks82.chatgpt.site/)** — ready-to-install skills for Claude Code
+>
+> ---
+>
+> ## 🔧 My Projects
+>
+> - **[exb-publish-agol](https://github.com/teeks822828/exb-publish-agol)** — Claude Code skill: build, publish & debug ArcGIS Experience Builder apps on ArcGIS Online entirely by script
+>
+> - ---
+>
+> 📬 Feel free to explore my repos and grab a skill!
